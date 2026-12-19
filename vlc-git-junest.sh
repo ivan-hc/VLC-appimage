@@ -2,7 +2,7 @@
 
 APP=vlc-git
 BIN="vlc" #CHANGE THIS IF THE NAME OF THE BINARY IS DIFFERENT FROM "$APP" (for example, the binary of "obs-studio" is "obs")
-DEPENDENCES="ffmpeg fontconfig freetype2 fribidi gnutls harfbuzz libarchive libdvbpsi libidn libmad libmatroska libmpcdec libplacebo libsecret libupnp libxinerama libxml2 libxpm mesa qt6-base qt6-declarative rnnoise taglib cb-util-keysyms" #SYNTAX: "APP1 APP2 APP3 APP4...", LEAVE BLANK IF NO OTHER DEPENDENCIES ARE NEEDED
+DEPENDENCES="cb-util-keysyms ffmpeg fontconfig freetype2 fribidi gnutls harfbuzz libarchive libcaca libdvbpsi libgoom2 libidn libgme libmad libmatroska libmpcdec libmtp libnotify libpipewire libplacebo libprojectm libsecret libupnp libxinerama libxml2 libxpm mbedtls mesa protobuf qt6-base qt6-declarative rnnoise shine taglib twolame zvbi" #SYNTAX: "APP1 APP2 APP3 APP4...", LEAVE BLANK IF NO OTHER DEPENDENCIES ARE NEEDED
 BASICSTUFF="binutils debugedit gzip"
 COMPILERS="base-devel"
 
